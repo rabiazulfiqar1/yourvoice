@@ -6,6 +6,7 @@
 
 export const COUNTRIES = [
   { region: "AE", dialCode: "+971", flag: "🇦🇪", name: "UAE" },
+  { region: "AU", dialCode: "+61", flag: "🇦🇺", name: "Australia" },
   { region: "PK", dialCode: "+92", flag: "🇵🇰", name: "Pakistan" },
   { region: "IN", dialCode: "+91", flag: "🇮🇳", name: "India" },
   { region: "GB", dialCode: "+44", flag: "🇬🇧", name: "United Kingdom" },

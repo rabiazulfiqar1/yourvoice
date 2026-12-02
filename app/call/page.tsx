@@ -49,6 +49,7 @@ const REGIONS = [
   { value: "GB", label: "United Kingdom (GB)" },
   { value: "IN", label: "India (IN)" },
   { value: "AE", label: "UAE (AE)" },
+  { value: "AU", label: "Australia (AU)" },
 ];
 
 const LOCALES = [
